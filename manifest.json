@@ -1,0 +1,13 @@
+{
+  "name": "Calendario",
+  "short_name": "calendario",
+  "icons": [
+    {
+      "src": "zelda.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone"
+}
